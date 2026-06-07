@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Data
+faiss_index.bin
+faiss_metadata.pkl
+chat_logs.db
+uploads/
+.DS_Store
