@@ -1,6 +1,6 @@
 <div align="center">
 
-# SPSL Logistics Chatbot
+# SPSL Logistics Chatbot .
 
 ### AI-powered B2B document question answering for logistics operations
 
